@@ -1,0 +1,110 @@
+/* Estilos generales */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f4f9;
+
+  /* 👉 centrado con flex */
+  display: flex;
+  justify-content: center;
+  align-items: flex-start; /* arriba, no al medio vertical */
+  min-height: 100vh;
+}
+
+.contenedor {
+  text-align: center;
+  width: 100%;
+  max-width: 500px; /* evita que se estire mucho en pantallas grandes */
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+
+h1 {
+  color: #333;
+}
+
+h2 {
+  margin-top: 10px;
+  color: #444;
+}
+
+p {
+  font-size: 18px;
+  color: #555;
+}
+
+/* Botones principales */
+.botones {
+  margin: 20px 0;
+}
+
+.botones button {
+  margin: 10px;
+  padding: 12px 24px;
+  font-size: 16px;
+  cursor: pointer;
+  background: #0077ff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  transition: background 0.3s;
+}
+
+.botones button:hover {
+  background: #005fcc;
+}
+
+/* Resultado */
+.resultado {
+  margin-top: 20px;
+  font-size: 18px;
+}
+
+.resultado h3 {
+  margin-top: 10px;
+  color: #222;
+}
+
+/* Botón de reinicio */
+.reiniciar {
+  margin-top: 25px;
+  padding: 12px 24px;
+  font-size: 16px;
+  background: tomato;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.reiniciar:hover {
+  background: #d6341d;
+}
+
+/* 📱 Responsivo para móviles */
+@media (max-width: 600px) {
+  h1 {
+    font-size: 22px;
+  }
+
+  p, h2 {
+    font-size: 16px;
+  }
+
+  .botones button {
+    display: block;
+    width: 80%;
+    margin: 10px auto;
+    font-size: 18px;
+    padding: 14px;
+  }
+
+  .reiniciar {
+    width: 80%;
+    padding: 14px;
+    font-size: 18px;
+  }
+}
